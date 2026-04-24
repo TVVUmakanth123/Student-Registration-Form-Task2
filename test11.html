@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="tet.css">
+</head>
+<body>
+    <section id="form">
+        <marquee>Student Registration Form</marquee>
+        <h2>Student Registration Form</h2>
+        <form>
+            <label>Name:</label> <input type="text" placeholder="Enter your name"><br><br>
+            <label>Email id: </label><input type="email" placeholder="Enter your email"><br><br>
+            <label>Mobile Number:</label> 
+            <input type="number" placeholder="Enter your mobile number"><br><br>
+            <label>Alternate Mobile Number:</label>
+            <input type="number" name="Aletnate Number" placeholder="Enter your mobile number" required> <br><br>
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female<br><br>
+            <label>Skills:</label>
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JavaScript
+            <input type="checkbox"> Python<br><br>
+            <label>Course:</label>
+            <select>
+                <option>MCA</option>
+                <option>BSc</option>
+                <option>Intermediate</option>
+                <option>Tenth</option>
+            </select><br><br>
+            <label>Message:</label><br>
+            <textarea rows="4" cols="30" placeholder="some message here"></textarea><br><br>
+            <button onclick="alert('Registration Completed')">Submit</button>
+        </form>
+    </section>
+</body>
+</html>
